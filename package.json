@@ -76,6 +76,11 @@
     "sass": "1.69.3",
     "standard-version": "9.3.2"
   },
+  "overrides": {
+    "request": {
+      "form-data": "2.5.5"
+    }
+  },
   "jest": {
     "collectCoverage": true,
     "coverageReporters": [
