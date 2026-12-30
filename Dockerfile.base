@@ -11,7 +11,7 @@ WORKDIR /app
 COPY / /app
 RUN npm install -g npm@11.19.0 \
     && npm install pm2 -g --ignore-scripts \
-    && npm install --ignore-scripts
+    && npm ci --ignore-scripts
 
 # Default service port
 ARG PORT=4000
